@@ -12,7 +12,7 @@ class CommentController extends Controller
     public function store(Request $request,$post)
     {
         $this->validate($request,[
-            'comment' => 'required'
+            'comment' => 'required|string|max:1000'
         ]);
 
         $comment = new Comment();

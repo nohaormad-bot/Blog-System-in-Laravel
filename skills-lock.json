@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "deploying-to-cloud": {
+      "commit": "1caa4f209ed16a0d0cee120813db9f9af078c522",
+      "computedHash": "ee3b00953f35d340e938ce6d051c02b944cc9d630f1b79ba95048a7b6b8a9857",
+      "skillPath": ".ai/deployments/skill/deploying-to-cloud/SKILL.md",
+      "source": "laravel/boost",
+      "sourceType": "github"
+    },
+    "laravel-best-practices": {
+      "commit": "1caa4f209ed16a0d0cee120813db9f9af078c522",
+      "computedHash": "a92d7c727eaa27cb5153af54203ff6dbf283bf4b6b31aad6f6a12517b471a306",
+      "skillPath": ".ai/laravel/skill/laravel-best-practices/SKILL.md",
+      "source": "laravel/boost",
+      "sourceType": "github"
+    },
+    "pennant-development": {
+      "commit": "1caa4f209ed16a0d0cee120813db9f9af078c522",
+      "computedHash": "8f3c489d93c28abdb10ecdb3d2b727d43ce163259fd873a09eb7801f047be791",
+      "skillPath": ".ai/pennant/skill/pennant-development/SKILL.md",
+      "source": "laravel/boost",
+      "sourceType": "github"
+    },
+    "tailwindcss-development": {
+      "commit": "1caa4f209ed16a0d0cee120813db9f9af078c522",
+      "computedHash": "2fee93d432112ad50d99133bd0c945c8d936212afb06d117d5640baa42a893db",
+      "skillPath": ".ai/tailwindcss/3/skill/tailwindcss-development/SKILL.md",
+      "source": "laravel/boost",
+      "sourceType": "github"
+    },
+    "test-skill": {
+      "commit": "1caa4f209ed16a0d0cee120813db9f9af078c522",
+      "computedHash": "a98f2b5828fe03ac82d839b87df97006d6fdc6c44eab3d4d39fda250db14f9fd",
+      "skillPath": "tests/Fixtures/skills/test-skill/SKILL.md",
+      "source": "laravel/boost",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
